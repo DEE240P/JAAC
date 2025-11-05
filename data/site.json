@@ -1,0 +1,28 @@
+{
+  "name": "JAACS Barbershop",
+  "tagline": "Sharp cuts. South Side pride.",
+  "address": {
+    "street": "1126 W Lincoln Ave",
+    "city": "Milwaukee",
+    "state": "WI",
+    "zip": "53215"
+  },
+  "contact": {
+    "phone": "TODO: (414) XXX-XXXX",
+    "email": "TODO: info@jaacsbarbershop.com"
+  },
+  "hours": {
+    "monday": "9:00 AM - 7:00 PM",
+    "tuesday": "9:00 AM - 7:00 PM",
+    "wednesday": "9:00 AM - 7:00 PM",
+    "thursday": "9:00 AM - 7:00 PM",
+    "friday": "9:00 AM - 7:00 PM",
+    "saturday": "9:00 AM - 7:00 PM",
+    "sunday": "10:00 AM - 3:00 PM"
+  },
+  "social": {
+    "instagram": "#",
+    "facebook": "#"
+  },
+  "bookingUrl": "https://booksy.com"
+}

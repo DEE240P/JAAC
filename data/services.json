@@ -1,0 +1,65 @@
+[
+  {
+    "id": "1",
+    "name": "Signature Haircut",
+    "description": "Classic cut with consultation, shampoo, and style. Includes hot towel treatment.",
+    "price": 35,
+    "duration": 45
+  },
+  {
+    "id": "2",
+    "name": "Fade",
+    "description": "Precision fade (low, mid, or high) with sharp line-up and styling.",
+    "price": 40,
+    "duration": 50
+  },
+  {
+    "id": "3",
+    "name": "Beard Trim",
+    "description": "Shape and trim with hot towel, oil treatment, and line-up.",
+    "price": 20,
+    "duration": 25
+  },
+  {
+    "id": "4",
+    "name": "Haircut + Beard",
+    "description": "Complete grooming package. Haircut and beard trim combo.",
+    "price": 50,
+    "duration": 60
+  },
+  {
+    "id": "5",
+    "name": "Kids Cut",
+    "description": "Haircut for children 12 and under. Patient, friendly service.",
+    "price": 25,
+    "duration": 30
+  },
+  {
+    "id": "6",
+    "name": "Design/Line Art",
+    "description": "Custom hair designs and patterns. Express yourself.",
+    "price": 15,
+    "duration": 20
+  },
+  {
+    "id": "7",
+    "name": "Hot Shave",
+    "description": "Traditional straight razor shave with hot towels and premium products.",
+    "price": 30,
+    "duration": 35
+  },
+  {
+    "id": "8",
+    "name": "Buzz Cut",
+    "description": "All-over clipper cut. Quick, clean, and sharp.",
+    "price": 20,
+    "duration": 20
+  },
+  {
+    "id": "9",
+    "name": "Taper",
+    "description": "Classic taper cut with blend and style. Timeless look.",
+    "price": 35,
+    "duration": 40
+  }
+]

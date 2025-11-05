@@ -1,0 +1,327 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  /* Professional Navy Blue & Gold Color Palette */
+  --navy: #0f172a;
+  --navy-medium: #1e293b;
+  --navy-light: #334155;
+  --navy-lighter: #475569;
+  --gold: #c9a961;
+  --gold-light: #d4b877;
+  --gold-dark: #a08540;
+  --white: #ffffff;
+  --off-white: #fafafa;
+  --gray-50: #f8fafc;
+  --gray-100: #f1f5f9;
+  --gray-200: #e2e8f0;
+  --gray-300: #cbd5e1;
+  --gray-400: #94a3b8;
+  --gray-600: #475569;
+  --gray-700: #334155;
+  --gray-800: #1e293b;
+  --gray-900: #0f172a;
+
+  /* Professional Color Scheme */
+  --background: var(--white);
+  --foreground: var(--gray-900);
+  --card: var(--white);
+  --card-foreground: var(--gray-900);
+  --popover: var(--white);
+  --popover-foreground: var(--gray-900);
+  --primary: var(--navy);
+  --primary-foreground: var(--white);
+  --secondary: var(--gray-100);
+  --secondary-foreground: var(--gray-900);
+  --muted: var(--gray-100);
+  --muted-foreground: var(--gray-600);
+  --accent: var(--gold);
+  --accent-foreground: var(--navy);
+  --destructive: #dc2626;
+  --destructive-foreground: var(--white);
+  --border: var(--gray-200);
+  --input: var(--gray-100);
+  --ring: var(--gold);
+  --chart-1: var(--gold);
+  --chart-2: var(--gold-light);
+  --chart-3: var(--navy);
+  --chart-4: var(--gold-dark);
+  --chart-5: var(--navy-light);
+  --radius: 0.5rem;
+  --sidebar: var(--navy);
+  --sidebar-foreground: var(--white);
+  --sidebar-primary: var(--gold);
+  --sidebar-primary-foreground: var(--navy);
+  --sidebar-accent: var(--navy-medium);
+  --sidebar-accent-foreground: var(--white);
+  --sidebar-border: rgba(255, 255, 255, 0.1);
+  --sidebar-ring: var(--gold);
+}
+
+.dark {
+  /* Professional dark mode */
+  --background: var(--navy);
+  --foreground: var(--gray-50);
+  --card: var(--navy-medium);
+  --card-foreground: var(--gray-50);
+  --popover: var(--navy-medium);
+  --popover-foreground: var(--gray-50);
+  --primary: var(--gold);
+  --primary-foreground: var(--navy);
+  --secondary: var(--navy-light);
+  --secondary-foreground: var(--gray-50);
+  --muted: var(--navy-light);
+  --muted-foreground: var(--gray-400);
+  --accent: var(--gold);
+  --accent-foreground: var(--navy);
+  --destructive: #ef4444;
+  --destructive-foreground: var(--white);
+  --border: rgba(255, 255, 255, 0.1);
+  --input: var(--navy-light);
+  --ring: var(--gold);
+  --chart-1: var(--gold);
+  --chart-2: var(--gold-light);
+  --chart-3: var(--navy-light);
+  --chart-4: var(--gold-dark);
+  --chart-5: var(--navy-lighter);
+  --sidebar: var(--navy-medium);
+  --sidebar-foreground: var(--gray-50);
+  --sidebar-primary: var(--gold);
+  --sidebar-primary-foreground: var(--navy);
+  --sidebar-accent: var(--navy-light);
+  --sidebar-accent-foreground: var(--gray-50);
+  --sidebar-border: rgba(255, 255, 255, 0.1);
+  --sidebar-ring: var(--gold);
+}
+
+@theme inline {
+  --font-sans: "var(--font-inter)", system-ui, sans-serif;
+  --font-serif: "var(--font-playfair)", serif;
+
+  /* Professional Navy Blue Colors */
+  --color-navy: #0f172a;
+  --color-navy-medium: #1e293b;
+  --color-navy-light: #334155;
+  --color-navy-lighter: #475569;
+  
+  /* Refined Gold Colors */
+  --color-gold: #c9a961;
+  --color-gold-light: #d4b877;
+  --color-gold-dark: #a08540;
+
+  /* Map to Tailwind theme system */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+* {
+  border-color: theme("colors.border");
+}
+
+body {
+  background-color: theme("colors.background");
+  color: theme("colors.foreground");
+}
+
+/* Professional Gold Accents */
+.gold-glow {
+  box-shadow: 0 4px 6px -1px rgba(201, 169, 97, 0.1), 0 2px 4px -1px rgba(201, 169, 97, 0.06);
+}
+
+.gold-glow-hover {
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.gold-glow-hover:hover {
+  box-shadow: 0 10px 15px -3px rgba(201, 169, 97, 0.15), 0 4px 6px -2px rgba(201, 169, 97, 0.1);
+  transform: translateY(-1px);
+}
+
+/* Smooth transitions */
+a,
+button {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Added smooth scroll behavior */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Enhanced Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--gray-100);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--gray-300);
+  border-radius: 5px;
+  border: 2px solid var(--gray-100);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--gray-400);
+}
+
+/* Text Selection */
+::selection {
+  background-color: rgba(201, 169, 97, 0.2);
+  color: var(--navy);
+}
+
+::-moz-selection {
+  background-color: rgba(201, 169, 97, 0.2);
+  color: var(--navy);
+}
+
+/* Decorative Navy & Gold Pattern Overlay */
+.navy-gold-pattern {
+  position: relative;
+}
+
+.navy-gold-pattern::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: 
+    repeating-linear-gradient(
+      45deg,
+      transparent,
+      transparent 10px,
+      rgba(212, 175, 55, 0.02) 10px,
+      rgba(212, 175, 55, 0.02) 20px
+    );
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Gold Accent Line */
+.gold-accent-line {
+  position: relative;
+  padding-bottom: 1rem;
+}
+
+.gold-accent-line::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 60px;
+  height: 3px;
+  background: linear-gradient(90deg, var(--gold) 0%, transparent 100%);
+  border-radius: 2px;
+}
+
+/* Professional Card Hover Effects */
+.card-elevated {
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  border: 1px solid var(--gray-200);
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px -1px rgba(0, 0, 0, 0.1);
+}
+
+.card-elevated:hover {
+  transform: translateY(-2px);
+  border-color: var(--gold);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
+}
+
+/* Professional Text Effects */
+.gold-gradient-text {
+  background: linear-gradient(135deg, var(--gold) 0%, var(--gold-light) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Custom animations */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+.delay-1000 {
+  animation-delay: 1s;
+}
+
+/* Utility Classes for Navy and Gold */
+@layer utilities {
+  /* Navy Blue Utilities */
+  .bg-navy { background-color: var(--navy); }
+  .bg-navy-dark { background-color: var(--navy-dark); }
+  .bg-navy-light { background-color: var(--navy-light); }
+  .bg-navy-lighter { background-color: var(--navy-lighter); }
+  .text-navy { color: var(--navy); }
+  .text-navy-dark { color: var(--navy-dark); }
+  .text-navy-light { color: var(--navy-light); }
+  .border-navy { border-color: var(--navy); }
+  .border-navy-dark { border-color: var(--navy-dark); }
+  .border-navy-light { border-color: var(--navy-light); }
+
+  /* Gold Utilities */
+  .bg-gold { background-color: var(--gold); }
+  .bg-gold-light { background-color: var(--gold-light); }
+  .bg-gold-dark { background-color: var(--gold-dark); }
+  .text-gold { color: var(--gold); }
+  .text-gold-light { color: var(--gold-light); }
+  .text-gold-dark { color: var(--gold-dark); }
+  .border-gold { border-color: var(--gold); }
+  .border-gold-light { border-color: var(--gold-light); }
+  .border-gold-dark { border-color: var(--gold-dark); }
+}
